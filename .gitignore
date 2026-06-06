@@ -1,0 +1,36 @@
+node_modules
+.turbo
+.next
+out
+dist
+coverage
+
+# 환경변수 (절대 커밋 금지)
+.env
+.env.local
+.env.*.local
+.env.production
+.env.test
+
+# mobile-dev 토큰 임시 파일
+.dev-login.json
+
+# 로그
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# TypeScript 빌드 캐시
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 로컬
+.claude/settings.local.json
+.claude/logs/
+.claude/.env
+.codex/logs/
+.codex/.env
+.vscode
